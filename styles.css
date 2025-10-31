@@ -1,0 +1,32 @@
+/* styles.css */
+
+
+@font-face
+{
+	font-family: "JetBrainsMono";
+	src: url("JetBrainsMonoNerdFontMono-Regular.ttf");
+}
+
+body
+{
+	background-color: #7c7f93;
+	color: green;
+	font-family: "JetBrainsMono";
+}
+
+h1
+{
+	color: #c6a0f6;
+	padding-left: 50px;
+}
+
+h2
+{
+	color: black;
+	padding-left: 100px;
+}
+
+p
+{
+    color: black;
+    }

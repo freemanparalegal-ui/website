@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+.topHex {
+    border-bottom: 50px solid #555;
+	border-left: 25px solid transparent;
+	border-right: 25px solid transparent;
+	height: 200;
+	width: 100px;
+}
+
+.botHex {
+	border-left: 25px solid transparent;
+	border-right: 25px solid transparent;
+	border-top: 50px solid #555;
+	height: 100;
+	width: 100px;
+}
+
+</style>
+</head>
+<body>
+
+<h2>Hexagon CSS</h2>
+<div class="topHex"></div>
+<div class="botHex"></div>
+
+</body>
+</html> 
